@@ -5,7 +5,7 @@
 - [x] Backend: autenticação
 - [x] Backend: tipos de conteúdo
 - [x] Backend: itens, filtros e regras de progresso
-- [ ] Frontend: setup e autenticação
+- [x] Frontend: setup e autenticação
 - [ ] Frontend: dashboard
 - [ ] Frontend: detalhe do item e tipos
 - [ ] Teste de ponta a ponta
