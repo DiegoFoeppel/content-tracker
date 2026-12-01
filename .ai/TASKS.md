@@ -7,5 +7,5 @@
 - [x] Backend: itens, filtros e regras de progresso
 - [x] Frontend: setup e autenticação
 - [x] Frontend: dashboard
-- [ ] Frontend: detalhe do item e tipos
+- [x] Frontend: detalhe do item e tipos
 - [ ] Teste de ponta a ponta
