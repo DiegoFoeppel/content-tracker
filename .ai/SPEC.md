@@ -57,3 +57,7 @@ O frontend acessa a API pelo prefixo `/api`, que o proxy do Vite remove.
    - Dialog "Novo Conteúdo".
 3. **`/items/:id`**: editar dados, status e progresso; anotações em Markdown com preview; salvar e excluir (com confirmação).
 4. **`/types`**: gerenciar tipos de conteúdo.
+
+## 9. Tema
+- Claro, escuro ou sistema (padrão), escolhido em um menu presente em todas as telas.
+- A escolha fica salva no navegador e é aplicada antes do primeiro desenho da página.

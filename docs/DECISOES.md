@@ -26,3 +26,6 @@ Textarea com aba de preview. HTML cru dentro do Markdown não é renderizado.
 - Rotas novas: `/types`, `/items/stats` e `/items/categories` (os KPIs e o select de categoria precisam de dados sem filtro).
 - Link original aceita só `http` e `https`, para um link `javascript:` não virar script executável.
 - O Vite faz proxy de `/api` para o backend: mesma origem no navegador, sem CORS.
+
+## 6. Tema escuro sem biblioteca extra
+Um `ThemeProvider` pequeno, no formato que o shadcn sugere para Vite, substituiu o `next-themes` (que tinha entrado junto com o componente de toast). Um script no `index.html` aplica o tema antes do primeiro desenho.

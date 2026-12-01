@@ -11,6 +11,9 @@
 - [x] Frontend: detalhe do item e tipos
 - [x] Teste de ponta a ponta
 
+## Ajustes
+- [x] Tema claro, escuro e sistema
+
 ## Como foi testado
 - Regras de progresso: testes automatizados (`npm test` em `server/`).
 - API: roteiro avulso contra um PostgreSQL temporário (autenticação, validações, filtros, isolamento entre usuários). O roteiro não está no repositório.
@@ -21,5 +24,4 @@
 - [ ] Limite de tentativas no login (necessário antes de publicar na internet)
 - [ ] Botão de "+1" no card para avançar o progresso sem abrir o item
 - [ ] Ordenação e paginação da lista
-- [ ] Tema escuro
 - [ ] Dividir o bundle do frontend por rota (o Vite avisa que passou de 500 kB)

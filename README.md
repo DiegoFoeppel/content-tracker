@@ -8,6 +8,7 @@ Dashboard pessoal para organizar cursos, livros, vídeos, tutoriais e qualquer o
 - Filtrar por tipo, status, categoria e título, com os filtros salvos na URL
 - Anotar em Markdown dentro de cada item
 - Criar seus próprios tipos de conteúdo (Podcast, Artigo, o que quiser)
+- Alternar entre tema claro, escuro ou o do sistema
 
 ## Estrutura
 ```
