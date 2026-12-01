@@ -1,6 +1,7 @@
 import cookieParser from "cookie-parser";
 import express from "express";
 import { errorHandler } from "./middlewares/error-handler.js";
+import { authRoutes } from "./routes/auth.routes.js";
 
 export const app = express();
 
@@ -11,6 +12,8 @@ app.use(cookieParser());
 app.get("/health", (_req, res) => {
   res.json({ ok: true });
 });
+
+app.use("/auth", authRoutes);
 
 app.use((_req, res) => {
   res.status(404).json({ message: "Rota não encontrada" });
