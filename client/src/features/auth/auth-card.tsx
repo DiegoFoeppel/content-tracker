@@ -13,6 +13,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { ThemeToggle } from "@/features/theme/theme-toggle";
 import type { FieldErrors } from "@/lib/api";
 import { serverFieldErrors, validate } from "@/lib/form";
 
@@ -54,6 +55,7 @@ export function AuthCard<Values extends Record<string, string>>(props: AuthCardP
 
   return (
     <main className="grid min-h-svh place-content-center justify-items-center gap-6 p-4">
+      <ThemeToggle className="fixed top-3 right-3" />
       <div className="flex items-center gap-2 text-xl font-semibold">
         <LibraryBigIcon className="size-6" />
         StudyHub

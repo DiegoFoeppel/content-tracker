@@ -67,7 +67,7 @@ export function NotesEditor({ item, onDirtyChange }: NotesEditorProps) {
             />
           </TabsContent>
           <TabsContent value="preview">
-            <div className="prose prose-sm prose-neutral min-h-96 max-w-none overflow-x-auto rounded-lg border p-4 break-words">
+            <div className="prose prose-sm prose-neutral dark:prose-invert min-h-96 max-w-none overflow-x-auto rounded-lg border p-4 break-words">
               {notes.trim() ? (
                 <Markdown
                   remarkPlugins={[remarkGfm]}

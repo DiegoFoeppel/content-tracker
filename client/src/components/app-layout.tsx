@@ -4,6 +4,7 @@ import { Link, NavLink, Outlet } from "react-router";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { useLogout, useMe } from "@/features/auth/api";
+import { ThemeToggle } from "@/features/theme/theme-toggle";
 
 export function AppLayout() {
   const { data: user } = useMe();
@@ -12,7 +13,7 @@ export function AppLayout() {
   return (
     <div className="min-h-svh">
       <header className="border-b">
-        <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4">
+        <div className="mx-auto flex h-14 max-w-6xl items-center gap-2 px-4 sm:gap-4">
           <Link to="/" className="flex items-center gap-2 font-semibold">
             <LibraryBigIcon className="size-5" />
             StudyHub
@@ -39,17 +40,17 @@ export function AppLayout() {
           <span className="ml-auto hidden truncate text-sm text-muted-foreground sm:block">
             {user?.name}
           </span>
+          <ThemeToggle className="ml-auto sm:ml-0" />
           <Button
             variant="ghost"
             size="sm"
-            className="ml-auto sm:ml-0"
             disabled={logout.isPending}
             onClick={() =>
               logout.mutate(undefined, { onError: (error) => toast.error(error.message) })
             }
           >
             <LogOutIcon />
-            Sair
+            <span className="sr-only sm:not-sr-only">Sair</span>
           </Button>
         </div>
       </header>
