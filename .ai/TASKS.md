@@ -6,6 +6,6 @@
 - [x] Backend: tipos de conteúdo
 - [x] Backend: itens, filtros e regras de progresso
 - [x] Frontend: setup e autenticação
-- [ ] Frontend: dashboard
+- [x] Frontend: dashboard
 - [ ] Frontend: detalhe do item e tipos
 - [ ] Teste de ponta a ponta
