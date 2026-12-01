@@ -35,7 +35,7 @@ export function FilterBar() {
   const fromSelect = (value: string) => (value === ALL ? "" : value);
 
   return (
-    <div className="grid gap-3">
+    <div className="grid grid-cols-1 gap-3">
       <Tabs value={filters.type || ALL} onValueChange={(value) => setFilter("type", fromSelect(value))}>
         <div className="overflow-x-auto pb-1">
           <TabsList aria-label="Filtrar por tipo">
