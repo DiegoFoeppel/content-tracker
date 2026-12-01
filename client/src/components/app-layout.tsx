@@ -1,5 +1,6 @@
 import { LibraryBigIcon, LogOutIcon } from "lucide-react";
-import { Link, Outlet } from "react-router";
+import { cn } from "cn";
+import { Link, NavLink, Outlet } from "react-router";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { useLogout, useMe } from "@/features/auth/api";
@@ -16,10 +17,32 @@ export function AppLayout() {
             <LibraryBigIcon className="size-5" />
             StudyHub
           </Link>
-          <span className="ml-auto truncate text-sm text-muted-foreground">{user?.name}</span>
+          <nav className="flex gap-1 text-sm">
+            {[
+              { to: "/", label: "Dashboard" },
+              { to: "/types", label: "Tipos" },
+            ].map((link) => (
+              <NavLink
+                key={link.to}
+                to={link.to}
+                className={({ isActive }) =>
+                  cn(
+                    "rounded-md px-2 py-1 text-muted-foreground hover:text-foreground",
+                    isActive && "bg-muted text-foreground",
+                  )
+                }
+              >
+                {link.label}
+              </NavLink>
+            ))}
+          </nav>
+          <span className="ml-auto hidden truncate text-sm text-muted-foreground sm:block">
+            {user?.name}
+          </span>
           <Button
             variant="ghost"
             size="sm"
+            className="ml-auto sm:ml-0"
             disabled={logout.isPending}
             onClick={() =>
               logout.mutate(undefined, { onError: (error) => toast.error(error.message) })
