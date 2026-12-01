@@ -3,6 +3,7 @@ import express from "express";
 import { z } from "zod";
 import { errorHandler } from "./middlewares/error-handler.js";
 import { authRoutes } from "./routes/auth.routes.js";
+import { itemsRoutes } from "./routes/items.routes.js";
 import { typesRoutes } from "./routes/types.routes.js";
 
 // Mensagens padrão de validação em português
@@ -20,6 +21,7 @@ app.get("/health", (_req, res) => {
 
 app.use("/auth", authRoutes);
 app.use("/types", typesRoutes);
+app.use("/items", itemsRoutes);
 
 app.use((_req, res) => {
   res.status(404).json({ message: "Rota não encontrada" });
